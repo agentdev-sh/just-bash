@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@ai-sdk/gateway": "^3.0.172",
-    "@steipete/summarize-core": "^0.7.1",
+    "@steipete/summarize-core": "^0.17.0",
     "ai": "^6.0.253",
     "just-bash": "workspace:*"
   },
